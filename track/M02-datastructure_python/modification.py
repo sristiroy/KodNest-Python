@@ -9,8 +9,6 @@ print(first is second)
 print(first == second)
 
 
-
-
 #Modification/mutation
 
 num = [10, 20]

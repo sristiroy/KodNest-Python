@@ -42,6 +42,9 @@ print(yn, type(yn))
 for n in names:
     print(n)
 
+# constructors
+Student_info = (101, "Sri", "Python", 86)
+print(Student_info, type(Student_info))
 
 
 
@@ -63,3 +66,4 @@ a = (1, 2, 3)
 b = (5, 6, 7, 8)
 c = a+b
 print(c , type(c))
+

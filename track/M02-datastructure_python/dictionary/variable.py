@@ -20,7 +20,8 @@ print("Global x:", x)
 x = 10 #global variable
 def display():
     print(x)
-    x=20 #local variable
+    #x=20 #local variable
 display()
+x=20
 print(x)
 

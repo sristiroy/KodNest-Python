@@ -25,12 +25,7 @@
 
 # Try to predict the output before running each question.
 
-# ============================================================
-
-
-
-
-
+# =========================================================
 # ------------------------------------------------------------
 
 # LEVEL 1 - BASIC start:stop
@@ -135,7 +130,7 @@ print(text[2:10:2])#CEGI
 
 text = "1234567890"
 
-print(text[0:10:2])
+print(text[0:10:2])#13579
 # 20. Take every second number starting from index 1
 
 text = "1234567890"
@@ -223,7 +218,7 @@ print(text[1:5:2])#yh
 
 text = "Python"
 
-print(text[4:2])
+print(text[4:2])#
 
 # 33. What happens when start == stop?
 
@@ -235,7 +230,7 @@ print(text[2:2])#
 
 text = "Python"
 
-print(text[10:20])
+print(text[10:20])#
 
 # 35. What happens when stop is larger than the string length?
 
